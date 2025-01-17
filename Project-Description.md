@@ -37,7 +37,7 @@ developed in the context of the proposed project application and tested and save
 documentation of code evolution (effort). To ensure the viability of the project, beta documentation and code will be provided to select
 beta testers for comment and feedback.
 
-###Communication 
+### Communication 
 
 The professor and student will meet once a week to discuss progress and any "blocking" issues; the student will
 provide potential solutions to any blocks and discuss with the professor in the weekly meeting. The student will keep an up-to-date
