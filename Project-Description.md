@@ -28,3 +28,18 @@ potentially hundreds to thousands of researchers in its first year of use. Being
 the means to customize and extend the application to better suit their own and the economic community’s needs. As a student, I will
 gain valuable experience producing and delivering a productivity application in an open source environment. The application will
 also serve as a code example for future employers.
+
+### Methods
+
+Each of the four action points will require studying online documentation provided by each module's authors. In certain
+cases, online books from the CU library will extend the module documentation with useful examples and case studies. Code will be
+developed in the context of the proposed project application and tested and saved in a git repository on a regular basis creating
+documentation of code evolution (effort). To ensure the viability of the project, beta documentation and code will be provided to select
+beta testers for comment and feedback.
+
+###Communication 
+
+The professor and student will meet once a week to discuss progress and any "blocking" issues; the student will
+provide potential solutions to any blocks and discuss with the professor in the weekly meeting. The student will keep an up-to-date
+GitHub repository to document progress and share the site with the professor for her review. The site will include a wiki board with
+comments on recent progress.
