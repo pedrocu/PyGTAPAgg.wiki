@@ -15,7 +15,7 @@ prototype to include consistent function signatures and documentation tags and d
 3. Implement context sensitive help files utilizing PyQT help framework collections;
 4. Create GitHub repository and pages to support forking, and open source contributions.
 
-### Statement of Significance: 
+### Statement of Significance 
 
 The completion of the project will deliver an efficient means for economists to aggregate global economic
 data saving economic researchers significant amounts of time while improving their final analysis.
