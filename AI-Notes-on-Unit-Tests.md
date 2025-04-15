@@ -1,5 +1,7 @@
 In an effort to try and improve productivity of unit tests, I have attempted to have an AI agent write the code followed by my careful review of the code.  This blog docuemnts this AI experience:
 
+## Unittests
+
 * First thing to note, I am using copolit in git hub to write the code.  I tried having the public version of CHATGPT write the code, but it would nto do it without creating an account.  github copilot had no such restriction.  
 
 * My first attempts using github copilot were not great, as the agent could not understand the path to the code file on git hub. I changed the agent from 03-mini to chtgpt4o and it worked.
@@ -13,3 +15,10 @@ In an effort to try and improve productivity of unit tests, I have attempted to 
 * A few things it did really well, it structured the tests into groups I would not have thought of.  In particular, with the exceptions, it broke the tests in "success" and "failure" for the exceptions.  I liked that.  Also, for the picker objects, it built the same selection_list and tested it against that/.  Good idea.  
 
 * Overall, it was probably a time saver, but I had to know what it was doing and fix a number of issues.
+
+
+## Documenation
+
+* GPT40 did a much better job with generating documentation for functions, but like other cases, it had to be monitored carefully.  Sometimes the AI assistant generated documentation that did not apply to my code.  When I looked carefully at the AI generated document, it had changed my code.
+
+* Cutting and pasting or regenerating an entire file with documentation is likely a bad idea, since many things can go wrong and there is no guarantee the code will not be modified in unknown ways.
