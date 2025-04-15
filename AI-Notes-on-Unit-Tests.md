@@ -17,7 +17,7 @@ In an effort to try and improve productivity of unit tests, I have attempted to 
 * Overall, it was probably a time saver, but I had to know what it was doing and fix a number of issues.
 
 
-## Documenation
+## Documentation
 
 * GPT40 did a much better job with generating documentation for functions, but like other cases, it had to be monitored carefully.  Sometimes the AI assistant generated documentation that did not apply to my code.  When I looked carefully at the AI generated document, it had changed my code.
 
